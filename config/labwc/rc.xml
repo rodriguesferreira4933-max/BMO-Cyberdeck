@@ -1,0 +1,8 @@
+<labwc_config>
+    <keyboard>
+        <default />
+        <keybind key="W-Return">
+            <action name="Execute" command="foot" />
+        </keybind>
+    </keyboard>
+</labwc_config>
